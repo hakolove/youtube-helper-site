@@ -54,7 +54,7 @@
 
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: June 2025</p>
+  <p class="updated">Last updated: January 3, 2027</p>
 
   <p>
     <strong>YT Pilot</strong> is a desktop productivity tool designed for managing YouTube content.
@@ -88,8 +88,10 @@
   <h2>2. Google OAuth Scopes Used</h2>
 
   <p>
-    YT Pilot may request the following Google OAuth scopes to provide its YouTube content
-    management features:
+    YT Pilot 10.3 requests youtube.force-ssl for channel operations and requests
+    youtubepartner separately when an operator connects Content Manager.
+    The list below also covers other versions and upload workflows. Check the
+    Google consent screen to see which permissions your version requests.
   </p>
 
   <ul>
@@ -128,7 +130,7 @@
 
   <p>
     YT Pilot uses accessed Google and YouTube data solely to provide YouTube content
-    management functions inside the desktop application. Specifically, the data may be used to:
+    management functions and related team workflows. Specifically, the data may be used to:
   </p>
 
   <ul>
@@ -146,43 +148,41 @@
     or unrelated analytics.
   </p>
 
-  <h2>4. Data Storage</h2>
-
+  <h2>4. Data storage</h2>
   <p>
-    YT Pilot is a desktop application. OAuth tokens, such as access tokens and refresh tokens,
-    may be stored locally on the user's device using the operating system's secure credential
-    storage mechanism, such as the local keychain or credential manager.
+    YT Pilot runs on your desktop. When you enable remembered sessions in the Windows
+    version of 10.3, it stores encrypted refresh tokens under your Windows user profile.
+    Temporary sessions do not save these tokens for reuse. Team operation records are
+    stored separately in the team's Feishu workspace.
   </p>
 
+  <h2>5. Data sharing and disclosure</h2>
+  <p>YT Pilot uses YouTube API Services. See the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+    We do not sell or rent Google user data. The services below process information
+    for specific features.</p>
+  <ul>
+    <li><strong>Feishu.</strong> The team workflow reads show information and policies.
+    When an operator runs a video update, YT Pilot can write a record to a team table
+    so colleagues with table access can track the result. The record can include the
+    operator name, time, channel name and ID, video ID, asset ID, show title, content
+    type and an operation summary.</li>
+    <li><strong>Google translation services.</strong> Translation and localization can
+    send text such as titles and descriptions and the target language to Google Cloud
+    Translation or Google Translate. A browser-based translation can include the text
+    in the URL and browser history.</li>
+    <li><strong>Title creation.</strong> When you use AI title creation, the app sends
+    the prompt and source material used to compose it to OhMyGPT for processing by the
+    selected model. Do not include credentials or confidential material in prompts.</li>
+  </ul>
+  <p>We may also disclose information when required by law.</p>
+
+  <h2>6. Data retention</h2>
   <p>
-    YouTube content data accessed through the application is used to display and perform
-    user-requested operations inside the app. YT Pilot does not sell Google user data
-    or transfer Google user data to third parties.
-  </p>
-
-  <h2>5. Data Sharing and Disclosure</h2>
-
-  <p>
-    YT Pilot does not sell, rent, or share Google user data with third parties.
-    Google user data is used only to provide the app's YouTube content management features.
-  </p>
-
-  <p>
-    We may disclose information only if required to do so by law, regulation,
-    legal process, or enforceable governmental request.
-  </p>
-
-  <h2>6. Data Retention</h2>
-
-  <p>
-    OAuth tokens may remain stored locally on the user's device until the user signs out,
-    revokes access, uninstalls the application, clears local app data, or removes the stored
-    credentials from the operating system's credential manager.
-  </p>
-
-  <p>
-    YT Pilot does not retain Google user data for longer than necessary to provide
-    the requested application functionality.
+    Saved local credentials remain on the device until removed. Revoking Google access
+    prevents further authorized access but does not erase local files or existing
+    team records. Team records remain in the Feishu table until deleted by a workspace
+    administrator or another user with permission to remove them.
   </p>
 
   <h2>7. User Control and Data Deletion</h2>
@@ -204,8 +204,8 @@
   </p>
 
   <p>
-    If users want to request deletion of any data associated with their use of YT Pilot,
-    they may contact us using the contact email listed below.
+    To request deletion of a team record, contact us at the address below with
+    the affected video ID and approximate operation date. Do not send passwords or tokens.
   </p>
 
   <h2>8. Security</h2>
